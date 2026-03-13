@@ -1,0 +1,12 @@
+# Compiled class file
+*.class
+
+# Maven
+target/
+
+# Database files (Keep your data private!)
+*.db
+*.sqlite
+
+# NetBeans specific files
+nbproject/private/
